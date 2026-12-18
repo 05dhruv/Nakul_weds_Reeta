@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en" class="invitation-boot">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f1cad6">
+<meta name="description" content="Join Nakul and Reeta for their wedding on 28 January 2027.">
+<title>Nakul & Reeta · Wedding Invitation</title>
+<style>html.invitation-boot #invitation{visibility:hidden!important}body{background:#f6d8e1}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/royal-curtain-left.webp" fetchpriority="low">
+<link rel="preload" as="image" href="assets/royal-curtain-right.webp" fetchpriority="low">
+<script defer src="script.js"></script>
+<noscript><style>#opening,#curtains{display:none!important}html.invitation-boot #invitation{visibility:visible!important}body.invitation-locked{overflow:auto!important}</style></noscript>
+</head>
+<body class="invitation-locked">
+<audio id="weddingMusic" src="assets/wedding-music.mp3" preload="auto" autoplay loop playsinline aria-hidden="true"></audio>
+<div class="opening" id="opening" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+  <div class="opening-backdrop" aria-hidden="true"></div>
+  <div class="opening-vignette" aria-hidden="true"></div>
+  <div class="opening-frame" aria-hidden="true"></div>
+  <div class="opening-floral of-tl" aria-hidden="true"></div><div class="opening-floral of-tr" aria-hidden="true"></div>
+  <div class="opening-floral of-bl" aria-hidden="true"></div><div class="opening-floral of-br" aria-hidden="true"></div>
+  <div class="opening-inner">
+    <div class="opening-stage">
+      <div class="opening-copy">
+        <div class="ornament" aria-hidden="true">❦</div>
+        <p class="eyebrow">Together with their families</p>
+        <h2>Nakul <i class="weds-word">weds</i> Reeta</h2>
+        <div class="opening-title-rule" aria-hidden="true"><span>✧</span></div>
+      </div>
+      <div class="envelope">
+        <div class="envelope-back" aria-hidden="true"></div>
+        <div class="letter" aria-hidden="true">
+          <div class="letter-border">
+            <span class="letter-crest" aria-hidden="true"><span>N<i>&amp;</i>R</span></span>
+            <small class="letter-kicker">You're invited to the wedding of</small>
+            <span class="letter-names"><span>Nakul</span> <i class="weds-word">weds</i> <span>Reeta</span></span>
+            <span class="letter-focus-rule" aria-hidden="true">✧</span>
+            <small class="letter-event-date">Thursday, 28 January 2027</small>
+          </div>
+        </div>
+        <div class="envelope-front" aria-hidden="true"></div><div class="envelope-flap" aria-hidden="true"></div>
+        <span class="envelope-bloom left" aria-hidden="true"></span><span class="envelope-bloom right" aria-hidden="true"></span>
+        <div class="seal" aria-hidden="true"><span>N<span class="seal-amp">&amp;</span>R</span></div>
+        <span class="royal-seal-aura" aria-hidden="true"></span>
+        <span class="seal-sparks" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></span>
+        <button id="envelopeTap" class="envelope-open-hit" type="button" aria-label="Open the wedding invitation envelope"></button>
+      </div>
+    </div>
+    <button class="gold-button open-button" id="openInvitation" type="button">Tap to Open <span aria-hidden="true">✦</span></button>
+    <p class="opening-date">Thursday, 28 January 2027</p>
+  </div>
+  <div class="royal-reveal-wash" aria-hidden="true"></div>
+  <div class="letter-spotlight" id="letterSpotlight" hidden aria-hidden="true">
+    <div class="letter-focus" id="letterFocus">
+      <div class="letter-border">
+        <span class="letter-crest" aria-hidden="true"><span>N<i>&amp;</i>R</span></span>
+        <small class="letter-kicker">You're invited to the wedding of</small>
+        <span class="letter-names"><span>Nakul</span> <i class="weds-word">weds</i> <span>Reeta</span></span>
+        <span class="letter-focus-rule" aria-hidden="true">✧</span>
+        <small class="letter-event-date">Thursday, 28 January 2027</small>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="curtains" id="curtains" hidden aria-hidden="true">
+  <div class="curtain curtain-left"></div><div class="curtain curtain-right"></div>
+  <div class="curtain-stage-light"></div>
+  <div class="curtain-crest">
+    <span class="curtain-crest-ring"></span>
+    <span class="curtain-crest-mark">N<i>&amp;</i>R</span>
+  </div>
+</div>
+<main id="invitation">
+  <section class="chapter hero" id="home" aria-labelledby="couple">
+    <div class="hero-card">
+      <div class="hero-content">
+        <div class="hero-ornament ornament" aria-hidden="true">❦</div>
+        <p class="eyebrow">The Wedding of</p>
+        <h1 id="couple"><span class="hero-name">Nakul</span> <span class="amp weds-word">weds</span> <span class="hero-name">Reeta</span></h1>
+        <div class="diamond-rule" aria-hidden="true"><span>✧</span></div>
+        <p class="hero-date">Thursday, 28 January 2027</p>
+        <p class="hero-invite">Together with our families, we invite you to celebrate our special day.</p>
+      </div>
+      <figure class="palace-art">
+        <picture class="palace-scene">
+          <source media="(min-width: 800px) and (orientation: landscape)" srcset="assets/palace-wide.webp">
+          <img decoding="async" src="assets/palace.webp" width="1024" height="1016" alt="An exquisite pastel pink and gold royal Indian palace with ornate arches and rose gardens">
+        </picture>
+        <div class="palace-light" aria-hidden="true"></div>
+        <div class="fort-glints" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </figure>
+      <a class="scroll-link" href="#family">Discover the invitation <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <section class="chapter family chapter-tint" id="family" aria-labelledby="family-title">
+    <div class="section-heading family-heading">
+      <span class="ornament" aria-hidden="true">❦</span>
+      <h2 id="family-title">With Love &amp; Blessings</h2>
+      <div class="diamond-rule" aria-hidden="true"><span>✧</span></div>
+    </div>
+    <div class="scroll-paper royal-scroll" data-royal-scroll>
+      <div class="scroll-rod top" aria-hidden="true"><i class="rod-cap left"></i><i class="rod-cap right"></i></div>
+      <div class="scroll-sheet">
+        <div class="scroll-corner top-left" aria-hidden="true"></div>
+        <div class="scroll-corner top-right" aria-hidden="true"></div>
+        <div class="scroll-corner bottom-left" aria-hidden="true"></div>
+        <div class="scroll-corner bottom-right" aria-hidden="true"></div>
+        <div class="scroll-content">
+          <div class="scroll-medallion" aria-hidden="true"><span>N<i>&amp;</i>R</span></div>
+          <p class="intro">With immense joy and gratitude, our families request the honour of your presence at the wedding ceremony of</p>
+          <div class="family-names">
+            <div class="person">
+              <div class="person-ornament" aria-hidden="true">❦</div>
+              <h3>Nakul</h3>
+              <p class="eyebrow">Son of</p>
+              <p class="parents">Mr. Shiv Om Sharma<br><span>&amp;</span><br>Mrs. Renu Sharma</p>
+            </div>
+            <div class="family-join" aria-hidden="true"><span>♡</span></div>
+            <div class="person">
+              <div class="person-ornament" aria-hidden="true">❦</div>
+              <h3>Reeta</h3>
+              <p class="eyebrow">Daughter of</p>
+              <p class="parents">Mr. Ashok Kumar<br><span>&amp;</span><br>Mrs. Suman Devi</p>
+            </div>
+          </div>
+          <div class="diamond-rule scroll-rule" aria-hidden="true"><span>✧</span></div>
+          <p class="intro closing-blessing">Your presence and blessings will make our celebration even more special.</p>
+        </div>
+      </div>
+      <div class="scroll-rod bottom" aria-hidden="true"><i class="rod-cap left"></i><i class="rod-cap right"></i></div>
+    </div>
+  </section>
+
+  <section class="chapter celebrations festivities-spread" id="celebrations" aria-labelledby="festivities-title">
+    <div class="festive-blossom blossom-top-left" aria-hidden="true"></div>
+    <div class="festive-blossom blossom-top-right" aria-hidden="true"></div>
+    <div class="festive-blossom blossom-bottom-left" aria-hidden="true"></div>
+    <div class="festive-blossom blossom-bottom-right" aria-hidden="true"></div>
+    <div class="section-heading festivities-heading">
+      <span class="ornament" aria-hidden="true">❦</span>
+      <h2 id="festivities-title">Wedding Festivities</h2>
+      <div class="diamond-rule" aria-hidden="true"><span>✧</span></div>
+      <p class="festive-date">Tuesday, 26 January 2027</p>
+    </div>
+    <div class="festive-duo" data-animate>
+      <article class="festive-ceremony haldi" id="haldi" aria-labelledby="haldi-title">
+        <figure class="ritual-visual">
+          <div class="ritual-aura" aria-hidden="true"></div>
+          <img loading="lazy" decoding="async" src="assets/haldi-roses.webp" alt="Ornate gold bowl of haldi with pink roses and marigolds" width="720" height="720">
+          <span class="ritual-spark s1" aria-hidden="true">✦</span><span class="ritual-spark s2" aria-hidden="true">✧</span><span class="ritual-spark s3" aria-hidden="true">✦</span>
+        </figure>
+        <h3 id="haldi-title">Haldi <span>Ceremony</span></h3>
+        <div class="mini-rule" aria-hidden="true">✧</div>
+        <p class="festive-time">12:00 PM</p>
+        <p class="festive-dress"><span class="dress-swatch pink" aria-hidden="true"></span>Dress code: <strong>Pink</strong></p>
+      </article>
+
+      <div class="festive-divider" aria-hidden="true"><span class="divider-line"></span><span class="divider-medallion">❦</span><span class="divider-line"></span></div>
+
+      <article class="festive-ceremony mehndi" id="mehndi" aria-labelledby="mehndi-title">
+        <figure class="ritual-visual">
+          <div class="ritual-aura" aria-hidden="true"></div>
+          <img loading="lazy" decoding="async" src="assets/mehndi-tray.webp" alt="Gold mehndi tray with green henna cones and floral decorations" width="720" height="720">
+          <span class="ritual-spark s1" aria-hidden="true">✧</span><span class="ritual-spark s2" aria-hidden="true">✦</span><span class="ritual-spark s3" aria-hidden="true">✧</span>
+        </figure>
+        <h3 id="mehndi-title">Mehndi <span>Ceremony</span></h3>
+        <div class="mini-rule" aria-hidden="true">✧</div>
+        <p class="festive-time">5:00 PM</p>
+        <p class="festive-dress"><span class="dress-swatch green" aria-hidden="true"></span>Dress code: <strong>Green</strong></p>
+      </article>
+    </div>
+    <div class="festive-location" data-animate>
+      <div class="diamond-rule" aria-hidden="true"><span>✧</span></div>
+      <p class="shared-venue-label">Venue for both ceremonies</p>
+      <p class="venue-name">At Home</p>
+      <address>C-113 Sector-7, Behind 7 Wonder,<br>New Moradabad (Home)</address>
+    </div>
+  </section>
+
+  <section class="chapter wedding-chapter wedding-venue" aria-labelledby="wedding-title">
+    <div class="venue-floral venue-top-left" aria-hidden="true"></div>
+    <div class="venue-floral venue-top-right" aria-hidden="true"></div>
+    <div class="venue-floral venue-bottom-left" aria-hidden="true"></div>
+    <div class="venue-floral venue-bottom-right" aria-hidden="true"></div>
+    <article class="wedding-feature" id="wedding" data-animate aria-labelledby="wedding-title">
+      <figure class="wedding-scene" aria-label="Animated royal wedding mandap with an illustrated bride and groom">
+        <div class="wedding-scene-arch" aria-hidden="true"></div>
+        <div class="wedding-scene-halo" aria-hidden="true"></div>
+        <div class="mandap-stage">
+          <img loading="lazy" decoding="async" class="mandap-illustration" src="assets/royal-mandap.webp" alt="Ornate gold and pink floral wedding mandap" width="1000" height="1000">
+          <img loading="lazy" decoding="async" class="couple-illustration" src="assets/illustrated-couple.webp" alt="Illustrated Indian bride in pink lehenga and groom in ivory sherwani" width="700" height="1050">
+          <span class="wedding-glint wg1" aria-hidden="true">✧</span>
+          <span class="wedding-glint wg2" aria-hidden="true">✦</span>
+          <span class="wedding-glint wg3" aria-hidden="true">✧</span>
+          <span class="wedding-glint wg4" aria-hidden="true">✦</span>
+          <span class="scene-petal sp1" aria-hidden="true"></span>
+          <span class="scene-petal sp2" aria-hidden="true"></span>
+          <span class="scene-petal sp3" aria-hidden="true"></span>
+        </div>
+      </figure>
+      <div class="wedding-information">
+        <div class="wedding-emblem ornament" aria-hidden="true">❦</div>
+        <h3 id="wedding-title">The Wedding</h3>
+        <div class="diamond-rule wedding-rule" aria-hidden="true"><span>✧</span></div>
+        <time class="wedding-date-display" datetime="2027-01-28" aria-label="Thursday, 28 January 2027">
+          <span class="date-number">28</span>
+          <span class="date-side"><span class="date-month">January 2027</span>
+            <span class="date-weekday">Thursday</span></span>
+        </time>
+        <div class="wedding-venue-divider" aria-hidden="true"><span>✦</span></div>
+        <p class="wedding-venue-label">Wedding Venue</p>
+        <p class="wedding-venue-name">The Majestic Palace</p>
+        <address>Opp. Holiday Residency,<br>Zero Point</address>
+        <a class="gold-button wedding-map map-button" href="https://maps.app.goo.gl/WLViRUfjgUxNbucJA" target="_self" referrerpolicy="no-referrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </section>
+
+  <section class="chapter countdown countdown-royal" id="save-date" aria-labelledby="date-title">
+    <div class="date-floral df-tl" aria-hidden="true"></div><div class="date-floral df-tr" aria-hidden="true"></div>
+    <div class="date-floral df-bl" aria-hidden="true"></div><div class="date-floral df-br" aria-hidden="true"></div>
+    <header class="save-heading">
+      <div class="ornament" aria-hidden="true">❦</div>
+      <h2 id="date-title">Save the Date</h2>
+      <div class="diamond-rule" aria-hidden="true"><span>✧</span></div>
+      <p class="save-date-line"><time datetime="2027-01-28">Thursday, 28 January 2027</time></p>
+    </header>
+    <div class="countdown-spread" data-animate>
+      <div class="royal-calendar">
+        <div class="calendar-binding b1" aria-hidden="true"></div><div class="calendar-binding b2" aria-hidden="true"></div>
+        <div class="calendar-header">
+          <span class="calendar-monogram" aria-hidden="true">N<i>&amp;</i>R</span>
+          <p>January <span>2027</span></p>
+        </div>
+        <div class="calendar-body">
+          <table class="wedding-calendar" aria-label="January 2027 calendar, wedding day highlighted on the 28th">
+            <thead><tr><th scope="col">Sun</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th></tr></thead>
+            <tbody>
+              <tr><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td>1</td><td>2</td></tr>
+              <tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+              <tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
+              <tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr>
+              <tr><td>24</td><td>25</td><td>26</td><td>27</td><td class="wedding-day"><time datetime="2027-01-28" aria-label="Wedding day, Thursday 28 January 2027"><span>28</span><i aria-hidden="true">♡</i></time></td><td>29</td><td>30</td></tr>
+              <tr><td>31</td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td><td class="calendar-empty" aria-hidden="true"></td></tr>
+            </tbody>
+          </table>
+          <div class="calendar-caption"><span class="calendar-key" aria-hidden="true">♡</span> Our Wedding Day</div>
+        </div>
+      </div>
+      <div class="countdown-time">
+        <figure class="hourglass-visual">
+          <div class="hourglass-aura" aria-hidden="true"></div>
+          <img loading="lazy" decoding="async" src="assets/royal-hourglass.webp" alt="Antique golden hourglass decorated with pink roses" width="640" height="960">
+          <span class="hourglass-spark hs1" aria-hidden="true">✧</span><span class="hourglass-spark hs2" aria-hidden="true">✦</span>
+        </figure>
+        <p class="count-title" id="count-title">Until our wedding day</p>
+        <div class="time-dials" aria-label="Live countdown to the wedding date">
+          <div class="time-dial"><span class="dial-orbit" aria-hidden="true"></span><strong id="days">—</strong><span class="dial-label">Days</span></div>
+          <div class="time-dial"><span class="dial-orbit" aria-hidden="true"></span><strong id="hours">—</strong><span class="dial-label">Hours</span></div>
+          <div class="time-dial"><span class="dial-orbit" aria-hidden="true"></span><strong id="minutes">—</strong><span class="dial-label">Minutes</span></div>
+          <div class="time-dial"><span class="dial-orbit" aria-hidden="true"></span><strong id="seconds">—</strong><span class="dial-label">Seconds</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter welcome welcome-finale" id="welcome" aria-labelledby="welcome-title">
+    <div class="finale-garden" aria-hidden="true"></div>
+    <div class="finale-light" aria-hidden="true"></div>
+    <div class="finale-floral ff-left" aria-hidden="true"></div>
+    <div class="finale-floral ff-right" aria-hidden="true"></div>
+    <div class="finale-diya diya-left" aria-hidden="true"><div class="diya-aura"></div><img loading="lazy" decoding="async" src="assets/royal-diya.webp" alt="" width="640" height="640"></div>
+    <div class="finale-diya diya-right" aria-hidden="true"><div class="diya-aura"></div><img loading="lazy" decoding="async" src="assets/royal-diya.webp" alt="" width="640" height="640"></div>
+    <div class="finale-content" data-animate>
+      <div class="finale-crest" aria-hidden="true">
+        <div class="crest-orbit"></div>
+        <div class="finale-monogram"><span>N<i>&amp;</i>R</span></div>
+        <span class="crest-glint cg1">✦</span><span class="crest-glint cg2">✧</span>
+      </div>
+      <h2 id="welcome-title">Warmly Welcomed By</h2>
+      <div class="diamond-rule finale-rule" aria-hidden="true"><span>✧</span></div>
+      <div class="finale-hosts">
+        <p class="welcome-name host-first">Nishi Sharma</p>
+        <span class="welcome-amp host-amp">&amp;</span>
+        <p class="welcome-name host-second">Dev Sharma</p>
+      </div>
+      <div class="finale-divider" aria-hidden="true"><span>❦</span></div>
+      <p class="closing">We look forward to sharing the joy of this beautiful occasion with you.</p>
+    </div>
+  </section>
+</main>
+<div id="petals" aria-hidden="true"></div>
+
+<div class="music-dock" id="musicDock" hidden>
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="true" aria-label="Turn wedding music off">
+    <span class="music-note" aria-hidden="true">♫</span><span id="musicLabel">Music on</span>
+  </button>
+  <span class="music-status" id="musicStatus" role="status" hidden>Music unavailable</span>
+</div>
+<noscript><p class="noscript">The invitation is fully readable without JavaScript. Animations and countdown require JavaScript.</p></noscript>
+</body>
+</html>
